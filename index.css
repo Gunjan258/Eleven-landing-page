@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+    text-align: center;
+    background: #ffffff;
+    color: #111827;
+}
+.banner {
+    font-size: 15px;
+    color: black;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.middle {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+    margin-top: 120px;
+}
+
+img {
+    width: 20px;
+
+}
+
+.button {
+   display: flex;
+    flex-direction: column;
+    margin-left: 630px;
+    margin-right: 630px;
+    text-align: left;
+    gap: 8px;
+    border-radius: 10px;
+    background-color: white;
+   
+}
+
+.email{
+    padding: 10px 10px;
+    padding: 15px 10px;
+    border: 2px solid #E5E7EB;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.password {
+    padding: 15px 10px;
+    border: 2px solid #E5E7EB;
+    background-color: white;
+    border-radius: 5px;
+
+}
+p {
+    text-align: left;
+}
+
+.signup {
+    margin-top: 5px;
+    background-color: #B5B6BD
+;
+    padding: 6px 6px;
+    border-radius: 5px;
+    border: 0;
+    color: white;
+}
+
+.google {
+  display: flex;
+  align-items: right;
+  justify-content: flex-start; /* pushes content to left */
+  gap: 25px;
+  padding-left: 16px;
+  padding: 8px 8px;
+    border: 2px solid #E5E7EB;
+    background-color: white;
+    border-radius: 5px;
+    padding-right: ;
+    
+}
+
